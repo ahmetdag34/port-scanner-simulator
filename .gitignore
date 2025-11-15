@@ -1,0 +1,16 @@
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
+
+# Python dosyaları ve klasörleri
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+env/
+
+# IDE (VS Code) ve Editör geçici dosyaları
+.vscode/
+*~
+*.swp
